@@ -5,7 +5,7 @@
 La doc de typescript, super important !!!
 
 
-https://www.typescriptlang.org/docs/home.html
+[https://www.typescriptlang.org/docs/home.html]()
 
 https://code.visualstudio.com/docs/languages/typescript
 
@@ -33,3 +33,8 @@ http://brianflove.com/2016/11/08/typescript-2-express-node/
 * morgan
 * errorhandler
 * method-override
+
+Vérifier ce lien pour voir les différentes façons de débugger dans visual studio code
+
+[https://code.visualstudio.com/docs/nodejs/nodejs-debugging]()
+
