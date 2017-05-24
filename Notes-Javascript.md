@@ -47,3 +47,8 @@ Vérifier ce lien pour voir les différentes façons de débugger dans visual st
 [https://github.com/Microsoft/TypeScript-Node-Starter](https://github.com/Microsoft/TypeScript-Node-Starter)
 
 [https://www.mongodb.com/blog/post/schema-design-for-time-series-data-in-mongodb](https://www.mongodb.com/blog/post/schema-design-for-time-series-data-in-mongodb)
+
+
+[http://quasar-analytics.org/](http://quasar-analytics.org/)
+
+slam-data
